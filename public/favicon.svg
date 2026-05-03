@@ -1,0 +1,79 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @keyframes pulse-network {
+        0%, 100% { opacity: 0.3; }
+        50% { opacity: 1; }
+      }
+      @keyframes pulse-node {
+        0%, 100% { r: 2; opacity: 0.6; }
+        50% { r: 3.5; opacity: 1; }
+      }
+      .node { animation: pulse-node 2s ease-in-out infinite; }
+      .line { animation: pulse-network 3s ease-in-out infinite; }
+      .line-delay { animation-delay: 0.5s; }
+    </style>
+    <linearGradient id="grad-green" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8BC34A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6AAF29;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- White background -->
+  <rect width="64" height="64" fill="white"/>
+
+  <!-- Cellular network visualization -->
+  <!-- Top-left node -->
+  <circle cx="16" cy="16" r="2" fill="url(#grad-green)" class="node"/>
+
+  <!-- Top-center node -->
+  <circle cx="32" cy="12" r="2" fill="url(#grad-green)" class="node" style="animation-delay: 0.2s;"/>
+
+  <!-- Top-right node -->
+  <circle cx="48" cy="16" r="2" fill="url(#grad-green)" class="node" style="animation-delay: 0.4s;"/>
+
+  <!-- Center node (main) -->
+  <circle cx="32" cy="32" r="3" fill="url(#grad-green)" class="node" style="animation-delay: 0.1s;"/>
+
+  <!-- Bottom-left node -->
+  <circle cx="16" cy="48" r="2" fill="url(#grad-green)" class="node" style="animation-delay: 0.3s;"/>
+
+  <!-- Bottom-center node -->
+  <circle cx="32" cy="52" r="2" fill="url(#grad-green)" class="node" style="animation-delay: 0.5s;"/>
+
+  <!-- Bottom-right node -->
+  <circle cx="48" cy="48" r="2" fill="url(#grad-green)" class="node" style="animation-delay: 0.2s;"/>
+
+  <!-- Middle-left node -->
+  <circle cx="12" cy="32" r="2" fill="url(#grad-green)" class="node" style="animation-delay: 0.4s;"/>
+
+  <!-- Middle-right node -->
+  <circle cx="52" cy="32" r="2" fill="url(#grad-green)" class="node" style="animation-delay: 0.1s;"/>
+
+  <!-- Connection lines (cellular network) -->
+  <!-- Top horizontal -->
+  <line x1="16" y1="16" x2="32" y2="12" stroke="url(#grad-green)" stroke-width="1" opacity="0.5" class="line"/>
+  <line x1="32" y1="12" x2="48" y2="16" stroke="url(#grad-green)" stroke-width="1" opacity="0.5" class="line line-delay"/>
+
+  <!-- Vertical from top center -->
+  <line x1="32" y1="12" x2="32" y2="32" stroke="url(#grad-green)" stroke-width="1" opacity="0.5" class="line" style="animation-delay: 0.3s;"/>
+
+  <!-- Horizontal center -->
+  <line x1="12" y1="32" x2="32" y2="32" stroke="url(#grad-green)" stroke-width="1" opacity="0.5" class="line" style="animation-delay: 0.2s;"/>
+  <line x1="32" y1="32" x2="52" y2="32" stroke="url(#grad-green)" stroke-width="1" opacity="0.5" class="line line-delay" style="animation-delay: 0.4s;"/>
+
+  <!-- Diagonal connections -->
+  <line x1="16" y1="16" x2="32" y2="32" stroke="url(#grad-green)" stroke-width="1" opacity="0.4" class="line" style="animation-delay: 0.1s;"/>
+  <line x1="48" y1="16" x2="32" y2="32" stroke="url(#grad-green)" stroke-width="1" opacity="0.4" class="line" style="animation-delay: 0.5s;"/>
+
+  <!-- Bottom connections -->
+  <line x1="16" y1="48" x2="32" y2="52" stroke="url(#grad-green)" stroke-width="1" opacity="0.5" class="line" style="animation-delay: 0.2s;"/>
+  <line x1="32" y1="52" x2="48" y2="48" stroke="url(#grad-green)" stroke-width="1" opacity="0.5" class="line line-delay" style="animation-delay: 0.3s;"/>
+
+  <!-- Center to bottom -->
+  <line x1="32" y1="32" x2="32" y2="52" stroke="url(#grad-green)" stroke-width="1" opacity="0.5" class="line" style="animation-delay: 0.4s;"/>
+
+  <!-- Diagonal to bottom -->
+  <line x1="16" y1="48" x2="32" y2="32" stroke="url(#grad-green)" stroke-width="1" opacity="0.4" class="line" style="animation-delay: 0.3s;"/>
+  <line x1="48" y1="48" x2="32" y2="32" stroke="url(#grad-green)" stroke-width="1" opacity="0.4" class="line" style="animation-delay: 0.1s;"/>
+</svg>
